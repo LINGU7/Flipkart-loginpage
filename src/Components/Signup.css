@@ -1,0 +1,48 @@
+.Signup{
+    border-style: ridge;
+    width: 350px;
+    background-color: white;
+    height:auto;
+   border-radius: 10px;
+   margin: 0;
+   padding: 30px 20px;
+box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1100;
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.LoginBackground{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Createaccount{
+    margin-top: 50px;
+    height: 30px;
+    border-radius: 4px;
+    background-color: rgb(71, 71, 220);
+    color: white;
+    border: none;
+    transition: 1s;
+}
+.Createaccount:hover{
+    background-color: rgb(61, 39, 183);
+    transform: scale(0.97);
+}
+.Alreadyac {
+    background-color: white;
+}
+.Alreadyac span{
+    background-color: white;
+    color: blue;
+    cursor:pointer;
+    text-decoration: underline;
+}

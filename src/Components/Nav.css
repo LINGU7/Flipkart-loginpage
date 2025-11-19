@@ -1,0 +1,244 @@
+
+
+.fkheader{
+    margin: 0;
+    background-color: transparent;
+    height: 36px;
+}
+#Search {
+    height: 40px;
+    margin: 0 12px;
+    border-radius: 10px;
+    flex: 1;
+    max-width: 800px;
+    border: 1px solid #e0e0e0;
+    background-color: #f0f8ff;
+    padding: 6px 12px;
+}
+.Nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    z-index: 1000;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+}
+
+body {
+    background-color: rgb(240, 237, 237);
+}
+
+.Loginbtn{
+    margin-left: 66%;
+    /* margin-bottom: 100px; */
+    /* margin-top: -50px; */
+    width: 100px;
+    /* padding: 10px; */
+    /* height:50px; */
+    padding-left: 5px;
+      padding-right: 25px;
+    padding-top: 8px;
+     padding-bottom: 8px;
+
+    position: relative;
+    display: flex;
+    bottom: 39px;
+    cursor: pointer;
+    border-style: hidden;
+    background-color: white;
+    border-radius: 7px;
+   
+}
+.Loginimg{
+    margin-right: 5px;
+    margin-left: 8px;
+    background-color: white;
+    background: none;
+     
+    /* margin-top: 10px; */
+
+}
+
+.Loginbtn:hover{
+    color: white;
+    background-color: rgb(62, 62, 205);
+    
+}
+
+
+
+
+.Logindropdown{
+    height: 32px;
+    width: 90px;
+    border-radius: 4px;
+    background-color: white;
+}
+.Logindropdown option{
+    background-color: white;
+     /* border-style: none; */
+}
+.Mobtab{
+   
+    background-color: white;
+    margin-left: 50px;
+    display: flex;
+}
+.Electronics{
+   
+  
+    margin-top: 80px;
+    max-width: 95%;
+   margin-left: 60px;
+   border-style: none;
+   display: flex;
+    /* gap: 100px; */
+    /* padding: 20px; */
+  background-color: white;
+  /* margin-right: 10px; */
+  height: 150px;
+  text-align: center;
+
+
+}
+
+.p1{
+    height: 70px;
+    /* text-align: center; */
+    background-color: white;
+    margin-top: 10px;
+    /* align-items: center; */
+  
+    
+}
+.Electronics h4{
+/* align-items: center; */
+background-color: white;
+/* padding-inline-start: 20px; */
+/* text-align: center; */
+
+}
+
+.Electronics div{
+    background-color: white;
+    /* padding-left: 20px; */
+    margin-left: 75px;
+    padding-top: 10px;
+    /* margin-top: 20px; */
+    
+
+    
+}
+.Cart{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 36px;
+    padding: 6px 10px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+.Cart i{
+    font-size: 18px;
+}
+.Cart span{
+    font-size: 16px;
+}
+
+.cart-badge{
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #ff3b30;
+    color: #fff;
+    border-radius: 12px;
+    padding: 2px 6px;
+    font-size: 12px;
+    line-height: 1;
+    min-width: 20px;
+    text-align: center;
+}
+.Seller{
+    height: 34px;
+    padding: 6px 10px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+}
+.menu1{
+display: flex;
+background-color: white;
+gap: 60px;
+margin-left: 56px;
+padding-left: 60px;
+margin-top: 20px;
+max-width: 79%;
+height:335px;      /* உங்களுக்கு வேண்டிய height */
+    object-fit: contain;    
+}
+.p2 img{
+    background-color: white;
+   height: 150px;
+   align-items: center;
+   text-align: center;
+}
+.p2{
+    background-color: white;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.html{
+    display: flex;
+}
+.ad{
+    max-height: 330px;
+    width: 195px;
+    position: absolute;
+    left: 86.5%;
+    top: 31%;
+   height: 90%;
+    display: flex;
+    margin-top: -5px;
+}
+
+.menu222{
+    /* display: flex; */
+    border-style: ridge;
+    width: 17%;
+    /* height: 300px; */
+    align-items: center;
+    text-align: center;
+   
+}
+.menu222 img{
+height: 40%;
+width: 60%;
+align-items: center;
+margin-top: 20px;
+}
+.menu2{
+    border-style: ridge;
+    width: 80%;
+    
+}
+.menu222 h3{
+    text-align: left;
+    text-indent: 10px;
+    line-height: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+    font-size: 17px;
+}
+.menu222 span{
+    color: rgb(31, 109, 46);
+    font-weight: bolder;
+}

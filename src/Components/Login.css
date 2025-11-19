@@ -1,0 +1,38 @@
+.Loginpage{
+    border-style: ridge;
+    width: 350px;
+    background-color: white;
+    height:auto;
+   border-radius: 10px;
+   margin: 0;
+   padding: 30px 20px;
+box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+filter: none;
+    /* z-index: 1100; */
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.Login{
+    border-style: hidden;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.Loginpage h5{
+    background-color: white;
+}
+.Signuph span{
+    color: blue;
+    background-color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.Signuph {
+    background-color: white;
+    
+}
